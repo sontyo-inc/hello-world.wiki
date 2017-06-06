@@ -1,4 +1,4 @@
-# Hello world
+# Hello World
 
 ## 理念
 **日本の中からコンニチハ**
